@@ -1,0 +1,135 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #0f172a;
+    color: #ffffff;
+    padding: 20px 50px;
+    height: 100vh;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #c7d2fe;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn {
+    background: #38bdf8;
+    color: #0f172a;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.hero {
+    margin-top: 120px;
+    text-align: left;
+    width: 50%;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: #e0e7ff;
+}
+
+.cta-btn {
+    background: #38bdf8;
+    color: #0f172a;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 0;
+    background: #020617;
+}
+
+.feature-box {
+    background: #1e293b;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    text-align: center;
+    color: #e0e7ff;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.4);
+}
+
+.about-brand {
+    padding: 50px;
+    text-align: center;
+    background: #0f172a;
+    color: #c7d2fe;
+}
+
+.about-brand h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #38bdf8;
+}
+
+.about-brand p {
+    font-size: 18px;
+    width: 70%;
+    margin: auto;
+}
+
+.offer {
+    text-align: center;
+    padding: 60px 20px;
+    background: #38bdf8;
+    color: #0f172a;
+}
+
+.offer h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.offer p {
+    margin-bottom: 20px;
+}
+
+.cta-btn2 {
+    background: #0f172a;
+    color: #38bdf8;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer {
+    background: #020617;
+    color: #c7d2fe;
+    text-align: center;
+    padding: 20px;
+}
